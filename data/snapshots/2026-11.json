@@ -1,0 +1,399 @@
+{
+  "month": "2026-11",
+  "capturedAt": "2026-12-02T06:45:06.551Z",
+  "lastFetched": "2026-12-02T00:56:19.513Z",
+  "snapshotType": "active_inventory",
+  "measurementNote": "Active listings present in jobs.json at capture time; not a count of all jobs newly posted during the calendar month.",
+  "total": 118,
+  "quality": {
+    "schemaVersion": 1,
+    "checkedAt": "2026-12-02T06:45:06.551Z",
+    "warnings": [
+      {
+        "code": "date_drift",
+        "count": 58
+      },
+      {
+        "code": "legacy_missing_location",
+        "count": 1102
+      },
+      {
+        "code": "category_drift",
+        "count": 4
+      },
+      {
+        "code": "repeated_source_volume",
+        "count": 1,
+        "detail": "jobfind: 35 in 10 runs; coverage unverified"
+      },
+      {
+        "code": "stale_or_unverified_source",
+        "count": 51,
+        "detail": "kariera"
+      }
+    ],
+    "bySource": {
+      "corporate:advisable": {
+        "status": "skipped",
+        "last_success_at": null,
+        "scope": "legacy_unverified",
+        "method": null,
+        "inventory_count": 0,
+        "observed_count": null,
+        "comparable": false,
+        "missing": {
+          "company": 0,
+          "location": 0,
+          "employmentType": 0,
+          "salaryRaw": 0,
+          "date": 0
+        }
+      },
+      "corporate:althom": {
+        "status": "success",
+        "last_success_at": "2026-12-02T00:56:19.513Z",
+        "scope": "employer_adapter",
+        "method": "corporate:althom:posting-adapter:v1",
+        "inventory_count": 4,
+        "observed_count": 4,
+        "comparable": true,
+        "missing": {
+          "company": 0,
+          "location": 0,
+          "employmentType": 4,
+          "salaryRaw": 4,
+          "date": 4
+        }
+      },
+      "corporate:cosmos-sport": {
+        "status": "success",
+        "last_success_at": "2026-12-02T00:56:19.513Z",
+        "scope": "employer_adapter",
+        "method": "corporate:cosmos-sport:posting-adapter:v1",
+        "inventory_count": 3,
+        "observed_count": 3,
+        "comparable": true,
+        "missing": {
+          "company": 0,
+          "location": 0,
+          "employmentType": 0,
+          "salaryRaw": 3,
+          "date": 0
+        }
+      },
+      "corporate:irida-renesas": {
+        "status": "success",
+        "last_success_at": "2026-12-02T00:56:19.513Z",
+        "scope": "employer_adapter",
+        "method": "corporate:irida-renesas:posting-adapter:v1",
+        "inventory_count": 4,
+        "observed_count": 4,
+        "comparable": true,
+        "missing": {
+          "company": 0,
+          "location": 0,
+          "employmentType": 4,
+          "salaryRaw": 4,
+          "date": 0
+        }
+      },
+      "corporate:motodynamics": {
+        "status": "success",
+        "last_success_at": "2026-12-02T00:56:19.513Z",
+        "scope": "employer_adapter",
+        "method": "corporate:motodynamics:posting-adapter:v1",
+        "inventory_count": 1,
+        "observed_count": 1,
+        "comparable": true,
+        "missing": {
+          "company": 0,
+          "location": 0,
+          "employmentType": 0,
+          "salaryRaw": 1,
+          "date": 0
+        }
+      },
+      "corporate:netcompany": {
+        "status": "scheduled_skip",
+        "last_success_at": "2026-12-01T08:28:58.925Z",
+        "scope": "employer_adapter",
+        "method": "corporate:netcompany:posting-adapter:v1",
+        "inventory_count": 5,
+        "observed_count": 5,
+        "comparable": true,
+        "missing": {
+          "company": 0,
+          "location": 0,
+          "employmentType": 0,
+          "salaryRaw": 5,
+          "date": 0
+        }
+      },
+      "corporate:noesis": {
+        "status": "success",
+        "last_success_at": "2026-12-02T00:56:19.513Z",
+        "scope": "employer_adapter",
+        "method": "corporate:noesis:posting-adapter:v1",
+        "inventory_count": 1,
+        "observed_count": 1,
+        "comparable": true,
+        "missing": {
+          "company": 0,
+          "location": 0,
+          "employmentType": 1,
+          "salaryRaw": 1,
+          "date": 1
+        }
+      },
+      "corporate:plaisio": {
+        "status": "success",
+        "last_success_at": "2026-12-02T00:56:19.513Z",
+        "scope": "employer_adapter",
+        "method": "corporate:plaisio:posting-adapter:v1",
+        "inventory_count": 1,
+        "observed_count": 1,
+        "comparable": true,
+        "missing": {
+          "company": 0,
+          "location": 0,
+          "employmentType": 0,
+          "salaryRaw": 1,
+          "date": 0
+        }
+      },
+      "corporate:renesas": {
+        "status": "scheduled_skip",
+        "last_success_at": "2026-12-01T08:28:58.925Z",
+        "scope": "employer_adapter",
+        "method": "corporate:renesas:posting-adapter:v1",
+        "inventory_count": 1,
+        "observed_count": 1,
+        "comparable": true,
+        "missing": {
+          "company": 0,
+          "location": 0,
+          "employmentType": 0,
+          "salaryRaw": 1,
+          "date": 0
+        }
+      },
+      "corporate:tsmg": {
+        "status": "success",
+        "last_success_at": "2026-12-02T00:56:19.513Z",
+        "scope": "employer_adapter",
+        "method": "corporate:tsmg:posting-adapter:v1",
+        "inventory_count": 2,
+        "observed_count": 2,
+        "comparable": true,
+        "missing": {
+          "company": 0,
+          "location": 0,
+          "employmentType": 0,
+          "salaryRaw": 2,
+          "date": 2
+        }
+      },
+      "jobfind": {
+        "status": "success",
+        "last_success_at": "2026-12-02T00:56:19.513Z",
+        "scope": "listing_page_unverified",
+        "method": "jobfind:listing-page:v1",
+        "inventory_count": 35,
+        "observed_count": 35,
+        "comparable": true,
+        "missing": {
+          "company": 35,
+          "location": 0,
+          "employmentType": 0,
+          "salaryRaw": 29,
+          "date": 0
+        }
+      },
+      "kariera": {
+        "status": "skipped",
+        "last_success_at": "2026-11-14T13:06:35.072Z",
+        "scope": "legacy_unverified",
+        "method": null,
+        "inventory_count": 51,
+        "observed_count": 32,
+        "comparable": false,
+        "missing": {
+          "company": 32,
+          "location": 31,
+          "employmentType": 38,
+          "salaryRaw": 50,
+          "date": 17
+        }
+      },
+      "xe": {
+        "status": "success",
+        "last_success_at": "2026-12-02T00:56:19.513Z",
+        "scope": "listing_page_unverified",
+        "method": "xe:listing-page:v1",
+        "inventory_count": 10,
+        "observed_count": 10,
+        "comparable": true,
+        "missing": {
+          "company": 6,
+          "location": 0,
+          "employmentType": 10,
+          "salaryRaw": 8,
+          "date": 0
+        }
+      }
+    }
+  },
+  "ageWindow": {
+    "total": 118,
+    "visible30": 98,
+    "published30": 74,
+    "firstSeen30": 24,
+    "older": 20,
+    "unknown": 0
+  },
+  "byCategory": {
+    "sales": 37,
+    "hospitality": 8,
+    "admin": 15,
+    "construction": 20,
+    "tech": 10,
+    "logistics": 15,
+    "health": 0,
+    "education": 0,
+    "marketing": 1,
+    "other": 12
+  },
+  "bySource": {
+    "jobfind": 35,
+    "kariera": 51,
+    "xe": 10,
+    "corporate": 22,
+    "unknown": 0
+  },
+  "corporate": {
+    "coverage": {
+      "corporate:netcompany": {
+        "status": "scheduled_skip",
+        "company": "Netcompany",
+        "scraped_count": 0,
+        "retained_count": 5,
+        "public_count": 5
+      },
+      "corporate:renesas": {
+        "status": "scheduled_skip",
+        "company": "Renesas",
+        "scraped_count": 0,
+        "retained_count": 1,
+        "public_count": 1
+      },
+      "corporate:tsmg": {
+        "status": "success",
+        "company": "TSMG",
+        "scraped_count": 2,
+        "retained_count": 2,
+        "checked_at": "2026-12-02T00:56:12.524Z",
+        "public_count": 2
+      },
+      "corporate:motodynamics": {
+        "status": "success",
+        "company": "Motodynamics",
+        "scraped_count": 1,
+        "retained_count": 1,
+        "checked_at": "2026-12-02T00:56:12.524Z",
+        "public_count": 1
+      },
+      "corporate:cosmos-sport": {
+        "status": "success",
+        "company": "Cosmos Sport",
+        "scraped_count": 3,
+        "retained_count": 3,
+        "checked_at": "2026-12-02T00:56:12.524Z",
+        "public_count": 3
+      },
+      "corporate:plaisio": {
+        "status": "success",
+        "company": "Πλαίσιο",
+        "scraped_count": 1,
+        "retained_count": 1,
+        "checked_at": "2026-12-02T00:56:12.524Z",
+        "public_count": 1
+      },
+      "corporate:irida-renesas": {
+        "status": "success",
+        "company": "Renesas / Irida Labs",
+        "scraped_count": 4,
+        "retained_count": 4,
+        "checked_at": "2026-12-02T00:56:12.524Z",
+        "public_count": 4
+      },
+      "corporate:althom": {
+        "status": "success",
+        "company": "ALTHOM",
+        "scraped_count": 4,
+        "retained_count": 4,
+        "checked_at": "2026-12-02T00:56:12.524Z",
+        "public_count": 4
+      },
+      "corporate:noesis": {
+        "status": "success",
+        "company": "Noesis Technologies",
+        "scraped_count": 1,
+        "retained_count": 1,
+        "checked_at": "2026-12-02T00:56:12.524Z",
+        "public_count": 1
+      },
+      "corporate:advisable": {
+        "status": "skipped",
+        "company": "Advisable",
+        "scraped_count": 0,
+        "retained_count": 0,
+        "public_count": 0
+      }
+    },
+    "byCompany": {
+      "Netcompany": 5,
+      "Renesas": 1,
+      "TSMG": 2,
+      "Motodynamics": 1,
+      "Cosmos Sport": 3,
+      "Πλαίσιο": 1,
+      "Renesas / Irida Labs": 4,
+      "ALTHOM": 4,
+      "Noesis Technologies": 1
+    },
+    "bySubcategory": {
+      "Operations & Supply Chain": 1,
+      "Consulting & Project Management": 1,
+      "Software & IT": 4,
+      "Cloud & DevOps": 2,
+      "Μικροηλεκτρονική & Hardware": 2,
+      "Συλλογή δεδομένων πεδίου": 2,
+      "Λοιπές ειδικότητες": 1,
+      "Sales & Business Development": 3,
+      "Engineering": 4,
+      "Data & AI": 1,
+      "Τεχνική τεκμηρίωση": 1
+    },
+    "unverified": 0,
+    "ageWindow": {
+      "total": 22,
+      "visible30": 15,
+      "published30": 8,
+      "firstSeen30": 7,
+      "older": 7,
+      "unknown": 0
+    },
+    "publicAgeWindow": {
+      "total": 22,
+      "visible30": 15,
+      "published30": 8,
+      "firstSeen30": 7,
+      "older": 7,
+      "unknown": 0
+    }
+  },
+  "comparableCoverage": {
+    "available": false,
+    "reason": "missing_quality_baseline"
+  }
+}

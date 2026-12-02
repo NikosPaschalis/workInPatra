@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-01T15:55:23.202Z",
+  "generatedAt": "2026-12-02T06:45:06.551Z",
   "snapshotType": "active_inventory",
   "measurementNote": "Counts describe active listings present in jobs.json at capture time; they are not a count of all jobs newly posted during the calendar month.",
   "snapshots": [
@@ -37,6 +37,13 @@
       "capturedAt": "2026-11-01T15:55:23.198Z",
       "lastFetched": "2026-11-01T12:32:10.248Z",
       "total": 81
+    },
+    {
+      "month": "2026-11",
+      "file": "2026-11.json",
+      "capturedAt": "2026-12-02T06:45:06.551Z",
+      "lastFetched": "2026-12-02T00:56:19.513Z",
+      "total": 118
     }
   ]
 }
