@@ -1,3 +1,5 @@
+import { createHash } from "node:crypto";
+
 // Validated public metadata sources default on. Explicit false stops the collector.
 const defaults={workable:["motodynamics","cosmos-sport","plaisio"],html:["irida-renesas","althom","noesis"],lever:["tsmg"]};
 function selected(value,ids,id){
@@ -14,8 +16,18 @@ export function corporateEnabled(company,env=process.env){
  return false;
 }
 
-// Only the evening scheduled slot for SmartRecruiters. Keep cached records at the morning slot.
-export function corporateDue(company,env=process.env){
- if(company.provider&&company.provider!=="smartrecruiters")return true;
- return env.GITHUB_EVENT_NAME!=="schedule"||env.KARIERA_CRON==="0 18 * * *";
+// Pick one stable pair of UTC weekdays per week to distribute collection load.
+// Monday/Thursday or Tuesday/Friday keeps scheduled collections 3–5 days apart.
+export function corporateCollectionDays(now = new Date()){
+ const monday=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()));
+ monday.setUTCDate(monday.getUTCDate()-(monday.getUTCDay()+6)%7);
+ const week=monday.toISOString().slice(0,10);
+ const offset=createHash("sha256").update("corporate-week:"+week).digest()[0]%2;
+ return [1+offset,4+offset];
+}
+
+// Scheduled collections use only the evening slot. Deliberate manual runs remain available.
+export function corporateDue(company,env=process.env,now=new Date()){
+ if(env.GITHUB_EVENT_NAME!=="schedule")return true;
+ return env.KARIERA_CRON==="0 18 * * *"&&corporateCollectionDays(now).includes(now.getUTCDay());
 }
