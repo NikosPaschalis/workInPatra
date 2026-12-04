@@ -1,3 +1,21 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "title": "IQOS Advisor - Δίκτυο Καταστημάτων IQOS (Πάτρα)",
+      "company": "OPPORTYOUNITY!",
+      "url": "https://www.kariera.gr/jobs/sales-or-business-development-or-account-management-jobs/365528",
+      "sourceCategory": "Πωλήσεις / Διαχείριση Πελατών",
+      "employmentType": "Πλήρης απασχόληση",
+      "location": "Πάτρα",
+      "source": "kariera",
+      "dateRaw": "",
+      "date": null,
+      "tags": [
+        "Πωλήσεις / Διαχείριση Πελατών",
+        "Πλήρης απασχόληση"
+      ],
+      "manuallyVerifiedAt": "2026-12-04T13:12:37Z",
+      "category": "sales"
+    }
+  ]
 }
