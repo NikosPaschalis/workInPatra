@@ -18,7 +18,7 @@ WorkInPάτρα brings public job listings from Greek job boards, company career
 |---|---|
 | [JobFind](https://www.jobfind.gr), [XE](https://www.xe.gr/ergasia) | Scheduled twice daily |
 | [Kariera](https://www.kariera.gr) | Scheduled scraper currently paused; reviewed queue and previous inventory retained |
-| Netcompany, Renesas | SmartRecruiters public Posting API, evening scheduled slot only |
+| Netcompany, Renesas | SmartRecruiters public Posting API, twice-weekly evening schedule |
 | TSMG | Lever public postings |
 | Motodynamics, Cosmos Sport (including its brands), Πλαίσιο | Workable public postings |
 | Renesas / Irida Labs, ALTHOM, Noesis Technologies | Company career pages |
@@ -42,7 +42,7 @@ Nine company adapters are enabled by default; their actual availability varies. 
 - **Greek-friendly live search** — filter by title, company, or tags without requiring accents
 - **Deduplication** — cross-source title/company and URL matching; distinct corporate posting IDs and source inventory are preserved
 - **Responsive design** — works on desktop and mobile (iOS/Android)
-- **Auto-refresh** — scheduled runs at 06:00 and 18:00 UTC; Netcompany/Renesas only in the evening scheduled run
+- **Auto-refresh** — scheduled runs at 06:00 and 18:00 UTC; all corporate adapters run only on two selected evenings per UTC week (Monday/Thursday or Tuesday/Friday)
 - **Resilient source updates** — if one scraper fails, its last published jobs are preserved
 - **Electron review companion** — run sources independently, inspect results, approve/reject listings, and retain drafts locally
 - **Interactive Kariera capture** — open the Patra results in a restricted Electron window, complete any Cloudflare verification manually, save the rendered HTML, and process it locally with the existing Kariera parser
@@ -339,7 +339,7 @@ The repo is wired up to deploy automatically:
 - **Push to `main`** → Netlify redeploys the static site
 - **06:00 and 18:00 UTC** → GitHub Actions runs the source scrapers, preserves the previous listings of any temporarily failed source, validates and applies the curated/manual queues, commits the resulting dataset and queue state, triggers a Netlify redeploy, and then posts consolidated summaries to Telegram and Facebook
 
-To manually trigger a scrape: GitHub → Actions tab → "Scrape Jobs" → "Run workflow". This may send notifications. Netcompany/Renesas run only in the evening scheduled slot, or on manual runs. Kariera remains paused in the workflow until deliberately re-enabled. Corporate sources are enabled by default; `CORPORATE_CAREERS_ENABLED=false` stops them, `SMARTRECRUITERS_ENABLED=false` disables Netcompany/Renesas, and provider lists can narrow coverage. Do not treat these settings as provider authorization.
+To manually trigger a scrape: GitHub → Actions tab → "Scrape Jobs" → "Run workflow". This may send notifications. All corporate adapters run on two selected evenings per UTC week (Monday/Thursday or Tuesday/Friday, selected deterministically from the week). Scheduled skips retain previous inventory without fresh observations. Explicit manual runs remain available and can exceed this schedule. The 36-hour report comparability threshold remains unchanged; older retained corporate records are not fresh evidence. Kariera remains paused in the workflow until deliberately re-enabled. Corporate sources are enabled by default; `CORPORATE_CAREERS_ENABLED=false` stops them, `SMARTRECRUITERS_ENABLED=false` disables Netcompany/Renesas, and provider lists can narrow coverage. Do not treat these settings as provider authorization.
 
 The project currently uses free service allowances; provider limits and costs may change.
 
