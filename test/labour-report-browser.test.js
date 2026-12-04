@@ -33,10 +33,32 @@ test("report archive supports historical browsing and keyboard-accessible report
     page.on("pageerror", error => errors.push(error.message));
     await offline(page);
     await page.goto(origin + "/report.html");
-    await page.getByLabel("Διάρκεια").selectOption("6");
-    assert.equal(await page.locator("#archive-list > li:visible").count(), 0);
-    assert.equal(await page.getByRole("status").isVisible(), true);
-    await page.getByLabel("Διάρκεια").selectOption("3");
+    const archive = JSON.parse(await readFile("reports/index.json", "utf8"));
+    const visibleLinks = () => page.locator("#archive-list > li:visible > a")
+      .evaluateAll(links => links.map(link => link.getAttribute("href")).sort());
+    const durationFilter = page.getByLabel("Διάρκεια");
+    const emptyStatus = page.locator("#archive-empty");
+    for (const duration of ["3", "6", "12", ""]) {
+      const expected = archive.entries
+        .filter(entry => !duration || entry.duration === Number(duration))
+        .map(entry => entry.revisions.at(-1).url)
+        .sort();
+      await durationFilter.selectOption(duration);
+      assert.deepEqual(await visibleLinks(), expected, `archive filter: ${duration || "all"}`);
+      assert.equal(await emptyStatus.isVisible(), expected.length === 0);
+    }
+
+    // The first published six-month edition must stay accessible as the archive grows.
+    const firstSixMonthEdition = archive.entries.find(entry => entry.duration === 6 && entry.end === "2026-11");
+    assert.ok(firstSixMonthEdition, "November 2026 six-month edition must remain archived");
+    const sixMonthExample = firstSixMonthEdition.revisions.at(-1).url;
+    await durationFilter.selectOption("6");
+    await page.locator(`#archive-list a[href="${sixMonthExample}"]`).click();
+    assert.equal(new URL(page.url()).pathname, sixMonthExample);
+    assert.match(await page.getByRole("heading", { name: "Σύνοψη" }).textContent(), /Σύνοψη/);
+    assert.match(await page.locator(".lede").textContent(), /6 μήνες/);
+    await page.goto(origin + "/report.html");
+    await durationFilter.selectOption("3");
     assert.ok(await page.locator("#archive-list > li:visible").count() >= 3);
     await page.locator(`#archive-list a[href="${example}"]`).click();
     assert.equal(new URL(page.url()).pathname, example);
