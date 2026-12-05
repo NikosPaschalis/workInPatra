@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-05T00:49:01.480Z",
+  "checkedAt": "2026-12-05T15:02:41.109Z",
   "inventory": 121,
   "corporateInventory": 22,
-  "observations": 2365,
+  "observations": 2412,
   "distinctSourceListings": 270,
-  "runs": 48,
+  "runs": 49,
   "snapshots": 6,
   "errors": [],
   "warnings": [
@@ -20,6 +20,46 @@
     {
       "code": "category_drift",
       "count": 4
+    },
+    {
+      "code": "stale_or_unverified_source",
+      "count": 4,
+      "detail": "corporate:althom"
+    },
+    {
+      "code": "stale_or_unverified_source",
+      "count": 3,
+      "detail": "corporate:cosmos-sport"
+    },
+    {
+      "code": "stale_or_unverified_source",
+      "count": 4,
+      "detail": "corporate:irida-renesas"
+    },
+    {
+      "code": "stale_or_unverified_source",
+      "count": 1,
+      "detail": "corporate:motodynamics"
+    },
+    {
+      "code": "stale_or_unverified_source",
+      "count": 5,
+      "detail": "corporate:netcompany"
+    },
+    {
+      "code": "stale_or_unverified_source",
+      "count": 1,
+      "detail": "corporate:noesis"
+    },
+    {
+      "code": "stale_or_unverified_source",
+      "count": 1,
+      "detail": "corporate:plaisio"
+    },
+    {
+      "code": "stale_or_unverified_source",
+      "count": 1,
+      "detail": "corporate:renesas"
     },
     {
       "code": "stale_or_unverified_source",
@@ -61,7 +101,7 @@
       "method": "corporate:althom:posting-adapter:v1",
       "inventory_count": 4,
       "observed_count": 4,
-      "comparable": true,
+      "comparable": false,
       "missing": {
         "company": 0,
         "location": 0,
@@ -77,7 +117,7 @@
       "method": "corporate:cosmos-sport:posting-adapter:v1",
       "inventory_count": 3,
       "observed_count": 3,
-      "comparable": true,
+      "comparable": false,
       "missing": {
         "company": 0,
         "location": 0,
@@ -93,7 +133,7 @@
       "method": "corporate:irida-renesas:posting-adapter:v1",
       "inventory_count": 4,
       "observed_count": 4,
-      "comparable": true,
+      "comparable": false,
       "missing": {
         "company": 0,
         "location": 0,
@@ -109,7 +149,7 @@
       "method": "corporate:motodynamics:posting-adapter:v1",
       "inventory_count": 1,
       "observed_count": 1,
-      "comparable": true,
+      "comparable": false,
       "missing": {
         "company": 0,
         "location": 0,
@@ -125,7 +165,7 @@
       "method": "corporate:netcompany:posting-adapter:v1",
       "inventory_count": 5,
       "observed_count": 5,
-      "comparable": true,
+      "comparable": false,
       "missing": {
         "company": 0,
         "location": 0,
@@ -141,7 +181,7 @@
       "method": "corporate:noesis:posting-adapter:v1",
       "inventory_count": 1,
       "observed_count": 1,
-      "comparable": true,
+      "comparable": false,
       "missing": {
         "company": 0,
         "location": 0,
@@ -157,7 +197,7 @@
       "method": "corporate:plaisio:posting-adapter:v1",
       "inventory_count": 1,
       "observed_count": 1,
-      "comparable": true,
+      "comparable": false,
       "missing": {
         "company": 0,
         "location": 0,
@@ -173,7 +213,7 @@
       "method": "corporate:renesas:posting-adapter:v1",
       "inventory_count": 1,
       "observed_count": 1,
-      "comparable": true,
+      "comparable": false,
       "missing": {
         "company": 0,
         "location": 0,
@@ -200,7 +240,7 @@
     },
     "jobfind": {
       "status": "success",
-      "last_success_at": "2026-12-05T00:49:00.897Z",
+      "last_success_at": "2026-12-05T15:02:40.743Z",
       "scope": "listing_page_unverified",
       "method": "jobfind:listing-page:v1",
       "inventory_count": 35,
@@ -232,7 +272,7 @@
     },
     "xe": {
       "status": "success",
-      "last_success_at": "2026-12-05T00:49:00.897Z",
+      "last_success_at": "2026-12-05T15:02:40.743Z",
       "scope": "listing_page_unverified",
       "method": "xe:listing-page:v1",
       "inventory_count": 12,
