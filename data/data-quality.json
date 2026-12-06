@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-05T23:57:25.762Z",
+  "checkedAt": "2026-12-06T15:02:22.887Z",
   "inventory": 121,
   "corporateInventory": 22,
-  "observations": 2459,
+  "observations": 2506,
   "distinctSourceListings": 270,
-  "runs": 50,
+  "runs": 51,
   "snapshots": 6,
   "errors": [],
   "warnings": [
     {
       "code": "date_drift",
-      "count": 69
+      "count": 70
     },
     {
       "code": "legacy_missing_location",
@@ -240,7 +240,7 @@
     },
     "jobfind": {
       "status": "success",
-      "last_success_at": "2026-12-05T23:57:25.388Z",
+      "last_success_at": "2026-12-06T15:02:22.547Z",
       "scope": "listing_page_unverified",
       "method": "jobfind:listing-page:v1",
       "inventory_count": 35,
@@ -272,7 +272,7 @@
     },
     "xe": {
       "status": "success",
-      "last_success_at": "2026-12-05T23:57:25.388Z",
+      "last_success_at": "2026-12-06T15:02:22.547Z",
       "scope": "listing_page_unverified",
       "method": "xe:listing-page:v1",
       "inventory_count": 12,
