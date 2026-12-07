@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T00:04:28.249Z",
-  "inventory": 121,
+  "checkedAt": "2026-12-07T18:10:19.343Z",
+  "inventory": 124,
   "corporateInventory": 22,
-  "observations": 2553,
-  "distinctSourceListings": 270,
-  "runs": 52,
+  "observations": 2603,
+  "distinctSourceListings": 278,
+  "runs": 54,
   "snapshots": 6,
   "errors": [],
   "warnings": [
     {
       "code": "date_drift",
-      "count": 73
+      "count": 77
     },
     {
       "code": "legacy_missing_location",
@@ -73,7 +73,7 @@
     },
     {
       "code": "stale_or_unverified_source",
-      "count": 52,
+      "count": 54,
       "detail": "kariera"
     }
   ],
@@ -240,7 +240,7 @@
     },
     "jobfind": {
       "status": "success",
-      "last_success_at": "2026-12-07T00:04:27.848Z",
+      "last_success_at": "2026-12-07T18:10:18.939Z",
       "scope": "listing_page_unverified",
       "method": "jobfind:listing-page:v1",
       "inventory_count": 35,
@@ -250,7 +250,7 @@
         "company": 35,
         "location": 0,
         "employmentType": 0,
-        "salaryRaw": 30,
+        "salaryRaw": 29,
         "date": 0
       }
     },
@@ -259,29 +259,29 @@
       "last_success_at": "2026-11-14T13:06:35.072Z",
       "scope": "legacy_unverified",
       "method": null,
-      "inventory_count": 52,
+      "inventory_count": 54,
       "observed_count": 32,
       "comparable": false,
       "missing": {
         "company": 32,
         "location": 31,
         "employmentType": 38,
-        "salaryRaw": 51,
-        "date": 18
+        "salaryRaw": 53,
+        "date": 20
       }
     },
     "xe": {
       "status": "success",
-      "last_success_at": "2026-12-07T00:04:27.848Z",
+      "last_success_at": "2026-12-07T18:10:18.939Z",
       "scope": "listing_page_unverified",
       "method": "xe:listing-page:v1",
-      "inventory_count": 12,
-      "observed_count": 12,
+      "inventory_count": 13,
+      "observed_count": 13,
       "comparable": true,
       "missing": {
         "company": 4,
         "location": 0,
-        "employmentType": 12,
+        "employmentType": 13,
         "salaryRaw": 10,
         "date": 0
       }
