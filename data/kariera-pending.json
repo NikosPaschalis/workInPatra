@@ -1,3 +1,38 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "title": "Εξωτερικός Πωλητής ΔΕΗ Fiber | 1.100-1.300€, bonus, αυτοκίνητο",
+      "company": "CQS",
+      "url": "https://www.kariera.gr/jobs/sales-or-business-development-or-account-management-jobs/366799",
+      "sourceCategory": "Πωλήσεις / Διαχείριση Πελατών",
+      "employmentType": "Πλήρης απασχόληση",
+      "location": "Πάτρα",
+      "source": "kariera",
+      "dateRaw": "",
+      "date": null,
+      "tags": [
+        "Πωλήσεις / Διαχείριση Πελατών",
+        "Πλήρης απασχόληση"
+      ],
+      "manuallyVerifiedAt": "2026-12-07T13:16:11Z",
+      "category": "sales"
+    },
+    {
+      "title": "ASSISTANT MANAGER/VM - ΠΑΤΡΑ",
+      "company": "PINK WOMAN - INTRAFASHION GROUP ΑΒΕΕ",
+      "url": "https://www.kariera.gr/jobs/retail-jobs/366653",
+      "sourceCategory": "Λιανεμπόριο",
+      "employmentType": "Πλήρης απασχόληση",
+      "location": "Πάτρα",
+      "source": "kariera",
+      "dateRaw": "",
+      "date": null,
+      "tags": [
+        "Λιανεμπόριο",
+        "Πλήρης απασχόληση"
+      ],
+      "manuallyVerifiedAt": "2026-12-07T13:16:11Z",
+      "category": "sales"
+    }
+  ]
 }
