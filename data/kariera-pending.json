@@ -1,3 +1,74 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "title": "Finance Manager",
+      "company": "KSM Human Resources",
+      "url": "https://www.kariera.gr/jobs/general-management-jobs/367235",
+      "sourceCategory": "Γενική Διοίκηση",
+      "employmentType": "Πλήρης απασχόληση",
+      "location": "Πάτρα",
+      "source": "kariera",
+      "dateRaw": "",
+      "date": null,
+      "tags": [
+        "Γενική Διοίκηση",
+        "Πλήρης απασχόληση",
+        "Υβριδική εργασία"
+      ],
+      "manuallyVerifiedAt": "2026-12-09T13:13:09Z",
+      "category": "admin"
+    },
+    {
+      "title": "Clinic Manager (ΠΑΤΡΑ)",
+      "company": "Cosmetic Derma Medicine",
+      "url": "https://www.kariera.gr/jobs/sales-or-business-development-or-account-management-jobs/367148",
+      "sourceCategory": "Πωλήσεις / Διαχείριση Πελατών",
+      "employmentType": "Πλήρης απασχόληση",
+      "location": "Πάτρα",
+      "source": "kariera",
+      "dateRaw": "",
+      "date": null,
+      "tags": [
+        "Πωλήσεις / Διαχείριση Πελατών",
+        "Πλήρης απασχόληση"
+      ],
+      "manuallyVerifiedAt": "2026-12-09T13:13:09Z",
+      "category": "sales"
+    },
+    {
+      "title": "Family Advisor | Κατάστημα Vodafone (Πάτρα)",
+      "company": "Vodafone Shops & Support",
+      "url": "https://www.kariera.gr/jobs/sales-or-business-development-or-account-management-jobs/367097",
+      "sourceCategory": "Πωλήσεις / Διαχείριση Πελατών",
+      "employmentType": "Πλήρης απασχόληση",
+      "location": "Πάτρα",
+      "source": "kariera",
+      "dateRaw": "",
+      "date": null,
+      "tags": [
+        "Πωλήσεις / Διαχείριση Πελατών",
+        "Πλήρης απασχόληση"
+      ],
+      "manuallyVerifiedAt": "2026-12-09T13:13:09Z",
+      "category": "sales"
+    },
+    {
+      "title": "Σύμβουλος Εξυπηρέτησης Πελατών (Πάτρα)",
+      "company": "Telekom eValue",
+      "url": "https://www.kariera.gr/jobs/call-center-or-customer-support-jobs/366958",
+      "sourceCategory": "Τηλεφωνικό Κέντρο / Εξυπηρέτηση Πελατών",
+      "employmentType": "Μερική απασχόληση",
+      "location": "Πάτρα",
+      "source": "kariera",
+      "dateRaw": "",
+      "date": null,
+      "tags": [
+        "Τηλεφωνικό Κέντρο / Εξυπηρέτηση Πελατών",
+        "Μερική απασχόληση",
+        "Υβριδική εργασία"
+      ],
+      "manuallyVerifiedAt": "2026-12-09T13:13:09Z",
+      "category": "sales"
+    }
+  ]
 }
