@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T08:27:05.184Z",
-  "inventory": 128,
+  "checkedAt": "2026-12-16T16:37:10.079Z",
+  "inventory": 127,
   "corporateInventory": 23,
-  "observations": 3475,
-  "distinctSourceListings": 322,
-  "runs": 73,
+  "observations": 3520,
+  "distinctSourceListings": 328,
+  "runs": 75,
   "snapshots": 6,
   "errors": [],
   "warnings": [
@@ -78,7 +78,7 @@
     },
     {
       "code": "stale_or_unverified_source",
-      "count": 59,
+      "count": 60,
       "detail": "kariera"
     }
   ],
@@ -245,7 +245,7 @@
     },
     "jobfind": {
       "status": "success",
-      "last_success_at": "2026-12-16T08:27:04.721Z",
+      "last_success_at": "2026-12-16T16:37:09.680Z",
       "scope": "listing_page_unverified",
       "method": "jobfind:listing-page:v1",
       "inventory_count": 35,
@@ -255,7 +255,7 @@
         "company": 35,
         "location": 0,
         "employmentType": 0,
-        "salaryRaw": 25,
+        "salaryRaw": 26,
         "date": 0
       }
     },
@@ -264,30 +264,30 @@
       "last_success_at": "2026-11-14T13:06:35.072Z",
       "scope": "legacy_unverified",
       "method": null,
-      "inventory_count": 59,
+      "inventory_count": 60,
       "observed_count": 32,
       "comparable": false,
       "missing": {
         "company": 32,
         "location": 31,
         "employmentType": 38,
-        "salaryRaw": 58,
-        "date": 25
+        "salaryRaw": 59,
+        "date": 26
       }
     },
     "xe": {
       "status": "success",
-      "last_success_at": "2026-12-16T08:27:04.721Z",
+      "last_success_at": "2026-12-16T16:37:09.680Z",
       "scope": "listing_page_unverified",
       "method": "xe:listing-page:v1",
-      "inventory_count": 11,
-      "observed_count": 11,
+      "inventory_count": 9,
+      "observed_count": 9,
       "comparable": true,
       "missing": {
-        "company": 4,
+        "company": 3,
         "location": 0,
-        "employmentType": 11,
-        "salaryRaw": 7,
+        "employmentType": 9,
+        "salaryRaw": 5,
         "date": 0
       }
     }

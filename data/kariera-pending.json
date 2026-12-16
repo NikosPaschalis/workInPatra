@@ -1,22 +1,3 @@
 {
-  "jobs": [
-    {
-      "title": "Sales Representative Advisor - Πάτρα",
-      "company": "VODAFONE ΔΙΚΤΥΟ ΚΑΤΑΣΤΗΜΑΤΩΝ",
-      "url": "https://www.kariera.gr/jobs/call-center-or-customer-support-jobs/369314",
-      "sourceCategory": "Τηλεφωνικό Κέντρο / Εξυπηρέτηση Πελατών",
-      "employmentType": "Πλήρης απασχόληση",
-      "location": "Πάτρα",
-      "source": "kariera",
-      "dateRaw": "",
-      "date": null,
-      "tags": [
-        "Τηλεφωνικό Κέντρο / Εξυπηρέτηση Πελατών",
-        "Πλήρης απασχόληση",
-        "Τηλεργασία"
-      ],
-      "manuallyVerifiedAt": "2026-12-16T13:19:35Z",
-      "category": "sales"
-    }
-  ]
+  "jobs": []
 }
