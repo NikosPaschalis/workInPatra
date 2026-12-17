@@ -1,3 +1,102 @@
 {
-  "jobs": []
+  "jobs": [
+    {
+      "title": "BEAUTY ADVISOR ΦΑΡΜΑΚΕΙΩΝ - LAVISH CARE (ΠΑΤΡΑ)",
+      "company": "LAVISH CARE",
+      "location": "Πάτρα",
+      "url": "https://www.kariera.gr/jobs/sales-or-business-development-or-account-management-jobs/369727",
+      "source": "kariera",
+      "category": "sales",
+      "sourceCategory": "Πωλήσεις / Διαχείριση Πελατών",
+      "employmentType": "Πλήρης απασχόληση",
+      "tags": [
+        "Πωλήσεις / Διαχείριση Πελατών",
+        "Πλήρης απασχόληση"
+      ],
+      "date": null,
+      "dateRaw": "",
+      "manuallyVerifiedAt": "2026-12-17T13:53:57.000Z",
+      "observationKind": "manual",
+      "firstSeenAt": "2026-12-17T13:53:57.000Z",
+      "lastSeenAt": "2026-12-17T13:53:57.000Z",
+      "originalObservedDate": null,
+      "originalObservedDateAt": null,
+      "dateProvenance": "unavailable",
+      "dateChanged": false
+    },
+    {
+      "title": "Εκπρόσωποι Τηλεφωνικής Ενημέρωσης",
+      "company": "OPTIMAL HR GROUP",
+      "location": "Πάτρα",
+      "url": "https://www.kariera.gr/jobs/call-center-or-customer-support-jobs/369554",
+      "source": "kariera",
+      "category": "sales",
+      "sourceCategory": "Τηλεφωνικό Κέντρο / Εξυπηρέτηση Πελατών",
+      "employmentType": "Μερική απασχόληση",
+      "tags": [
+        "Τηλεφωνικό Κέντρο / Εξυπηρέτηση Πελατών",
+        "Μερική απασχόληση",
+        "Υβριδική εργασία"
+      ],
+      "date": null,
+      "dateRaw": "",
+      "manuallyVerifiedAt": "2026-12-17T13:53:57.000Z",
+      "observationKind": "manual",
+      "firstSeenAt": "2026-12-17T13:53:57.000Z",
+      "lastSeenAt": "2026-12-17T13:53:57.000Z",
+      "originalObservedDate": null,
+      "originalObservedDateAt": null,
+      "dateProvenance": "unavailable",
+      "dateChanged": false
+    },
+    {
+      "title": "Υπάλληλος Τμήματος Ταμείων -IKEA PATRA (4ωρης απασχόλησης)",
+      "company": "IKEA",
+      "location": "Πάτρα",
+      "url": "https://www.kariera.gr/jobs/other-jobs/366377",
+      "source": "kariera",
+      "category": "other",
+      "sourceCategory": "Άλλη κατηγορία",
+      "employmentType": "Μερική απασχόληση",
+      "tags": [
+        "Άλλη κατηγορία",
+        "Μερική απασχόληση"
+      ],
+      "date": null,
+      "dateRaw": "",
+      "manuallyVerifiedAt": "2026-12-17T13:53:57.000Z",
+      "observationKind": "manual",
+      "firstSeenAt": "2026-12-17T13:53:57.000Z",
+      "lastSeenAt": "2026-12-17T13:53:57.000Z",
+      "originalObservedDate": null,
+      "originalObservedDateAt": null,
+      "dateProvenance": "unavailable",
+      "dateChanged": false
+    },
+    {
+      "title": "B2C IQOS Trade Specialist - Προωθητής στη Μικρή Λιανική (Πάτρα)",
+      "company": "MSPS ΑΕ",
+      "location": "Πάτρα",
+      "url": "https://www.kariera.gr/jobs/sales-or-business-development-or-account-management-jobs/366167",
+      "source": "kariera",
+      "category": "sales",
+      "sourceCategory": "Πωλήσεις / Διαχείριση Πελατών",
+      "employmentType": "Πλήρης απασχόληση",
+      "tags": [
+        "Πωλήσεις / Διαχείριση Πελατών",
+        "Πλήρης απασχόληση",
+        "Entry / Αρχάριος"
+      ],
+      "date": null,
+      "dateRaw": "",
+      "manuallyVerifiedAt": "2026-12-17T13:53:57.000Z",
+      "observationKind": "manual",
+      "firstSeenAt": "2026-12-17T13:53:57.000Z",
+      "lastSeenAt": "2026-12-17T13:53:57.000Z",
+      "originalObservedDate": null,
+      "originalObservedDateAt": null,
+      "dateProvenance": "unavailable",
+      "dateChanged": false
+    }
+  ]
 }
