@@ -1,28 +1,3 @@
 {
-  "jobs": [
-    {
-      "title": "Σύμβουλος Ασφαλιστικών & Επενδυτικών Υπηρεσιών | Πάτρα",
-      "company": "ERGO ΑΣΦΑΛΙΣΤΙΚΗ ΜΟΝΟΠΡΟΣΩΠΗ Α.Ε.",
-      "location": "Πάτρα",
-      "employmentType": "Πλήρης απασχόληση",
-      "salaryRaw": "",
-      "dateRaw": "",
-      "sourceCategory": "Πωλήσεις / Διαχείριση Πελατών",
-      "tags": [
-        "Πωλήσεις / Διαχείριση Πελατών",
-        "Πλήρης απασχόληση"
-      ],
-      "url": "https://www.kariera.gr/jobs/sales-or-business-development-or-account-management-jobs/370132",
-      "source": "kariera",
-      "date": null,
-      "category": "sales",
-      "manuallyVerifiedAt": "2026-12-19T13:53:50.000Z",
-      "firstSeenAt": "2026-12-19T13:53:50.000Z",
-      "lastSeenAt": "2026-12-19T13:53:50.000Z",
-      "originalObservedDate": null,
-      "originalObservedDateAt": null,
-      "dateProvenance": "unavailable",
-      "dateChanged": false
-    }
-  ]
+  "jobs": []
 }

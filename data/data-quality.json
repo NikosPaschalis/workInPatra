@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T11:23:02.446Z",
-  "inventory": 126,
+  "checkedAt": "2026-12-19T21:05:47.284Z",
+  "inventory": 125,
   "corporateInventory": 22,
-  "observations": 3792,
-  "distinctSourceListings": 336,
-  "runs": 82,
+  "observations": 3831,
+  "distinctSourceListings": 337,
+  "runs": 84,
   "snapshots": 6,
   "errors": [],
   "warnings": [
@@ -78,8 +78,13 @@
     },
     {
       "code": "stale_or_unverified_source",
-      "count": 64,
+      "count": 65,
       "detail": "kariera"
+    },
+    {
+      "code": "source_volume_shift",
+      "count": 1,
+      "detail": "xe"
     }
   ],
   "bySource": {
@@ -245,7 +250,7 @@
     },
     "jobfind": {
       "status": "success",
-      "last_success_at": "2026-12-19T11:23:01.897Z",
+      "last_success_at": "2026-12-19T21:05:46.740Z",
       "scope": "listing_page_unverified",
       "method": "jobfind:listing-page:v1",
       "inventory_count": 35,
@@ -264,30 +269,30 @@
       "last_success_at": "2026-11-14T13:06:35.072Z",
       "scope": "legacy_unverified",
       "method": null,
-      "inventory_count": 64,
+      "inventory_count": 65,
       "observed_count": 32,
       "comparable": false,
       "missing": {
         "company": 32,
         "location": 31,
         "employmentType": 38,
-        "salaryRaw": 63,
-        "date": 30
+        "salaryRaw": 64,
+        "date": 31
       }
     },
     "xe": {
       "status": "success",
-      "last_success_at": "2026-12-19T11:23:01.897Z",
+      "last_success_at": "2026-12-19T21:05:46.740Z",
       "scope": "listing_page_unverified",
       "method": "xe:listing-page:v1",
-      "inventory_count": 5,
-      "observed_count": 5,
+      "inventory_count": 3,
+      "observed_count": 3,
       "comparable": true,
       "missing": {
-        "company": 2,
+        "company": 1,
         "location": 0,
-        "employmentType": 5,
-        "salaryRaw": 3,
+        "employmentType": 3,
+        "salaryRaw": 2,
         "date": 0
       }
     }
