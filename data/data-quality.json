@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T13:20:47.398Z",
+  "checkedAt": "2026-12-22T22:54:39.548Z",
   "inventory": 126,
   "corporateInventory": 22,
-  "observations": 4044,
-  "distinctSourceListings": 341,
-  "runs": 89,
+  "observations": 4105,
+  "distinctSourceListings": 343,
+  "runs": 90,
   "snapshots": 6,
   "errors": [],
   "warnings": [
@@ -25,11 +25,6 @@
       "code": "source_volume_shift",
       "count": 1,
       "detail": "corporate:motodynamics"
-    },
-    {
-      "code": "source_volume_shift",
-      "count": 1,
-      "detail": "corporate:renesas"
     },
     {
       "code": "repeated_source_volume",
@@ -60,8 +55,8 @@
       }
     },
     "corporate:althom": {
-      "status": "scheduled_skip",
-      "last_success_at": "2026-12-22T00:18:20.946Z",
+      "status": "success",
+      "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "employer_adapter",
       "method": "corporate:althom:posting-adapter:v1",
       "inventory_count": 4,
@@ -76,8 +71,8 @@
       }
     },
     "corporate:cosmos-sport": {
-      "status": "scheduled_skip",
-      "last_success_at": "2026-12-22T00:18:20.946Z",
+      "status": "success",
+      "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "employer_adapter",
       "method": "corporate:cosmos-sport:posting-adapter:v1",
       "inventory_count": 3,
@@ -92,8 +87,8 @@
       }
     },
     "corporate:irida-renesas": {
-      "status": "scheduled_skip",
-      "last_success_at": "2026-12-22T00:18:20.946Z",
+      "status": "success",
+      "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "employer_adapter",
       "method": "corporate:irida-renesas:posting-adapter:v1",
       "inventory_count": 4,
@@ -108,8 +103,8 @@
       }
     },
     "corporate:motodynamics": {
-      "status": "scheduled_skip",
-      "last_success_at": "2026-12-22T00:18:20.946Z",
+      "status": "success",
+      "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "employer_adapter",
       "method": "corporate:motodynamics:posting-adapter:v1",
       "inventory_count": 3,
@@ -124,8 +119,8 @@
       }
     },
     "corporate:netcompany": {
-      "status": "scheduled_skip",
-      "last_success_at": "2026-12-22T00:18:20.946Z",
+      "status": "success",
+      "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "employer_adapter",
       "method": "corporate:netcompany:posting-adapter:v1",
       "inventory_count": 4,
@@ -140,8 +135,8 @@
       }
     },
     "corporate:noesis": {
-      "status": "scheduled_skip",
-      "last_success_at": "2026-12-22T00:18:20.946Z",
+      "status": "success",
+      "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "employer_adapter",
       "method": "corporate:noesis:posting-adapter:v1",
       "inventory_count": 1,
@@ -156,8 +151,8 @@
       }
     },
     "corporate:plaisio": {
-      "status": "scheduled_skip",
-      "last_success_at": "2026-12-22T00:18:20.946Z",
+      "status": "success",
+      "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "employer_adapter",
       "method": "corporate:plaisio:posting-adapter:v1",
       "inventory_count": 1,
@@ -172,8 +167,8 @@
       }
     },
     "corporate:renesas": {
-      "status": "scheduled_skip",
-      "last_success_at": "2026-12-22T00:18:20.946Z",
+      "status": "success",
+      "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "employer_adapter",
       "method": "corporate:renesas:posting-adapter:v1",
       "inventory_count": 0,
@@ -188,8 +183,8 @@
       }
     },
     "corporate:tsmg": {
-      "status": "scheduled_skip",
-      "last_success_at": "2026-12-22T00:18:20.946Z",
+      "status": "success",
+      "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "employer_adapter",
       "method": "corporate:tsmg:posting-adapter:v1",
       "inventory_count": 2,
@@ -205,7 +200,7 @@
     },
     "jobfind": {
       "status": "success",
-      "last_success_at": "2026-12-22T13:20:46.607Z",
+      "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "listing_page_unverified",
       "method": "jobfind:listing-page:v1",
       "inventory_count": 35,
@@ -237,7 +232,7 @@
     },
     "xe": {
       "status": "success",
-      "last_success_at": "2026-12-22T13:20:46.607Z",
+      "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "listing_page_unverified",
       "method": "xe:listing-page:v1",
       "inventory_count": 4,
