@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T00:18:21.726Z",
-  "inventory": 125,
+  "checkedAt": "2026-12-22T13:20:47.398Z",
+  "inventory": 126,
   "corporateInventory": 22,
-  "observations": 4005,
-  "distinctSourceListings": 340,
-  "runs": 88,
+  "observations": 4044,
+  "distinctSourceListings": 341,
+  "runs": 89,
   "snapshots": 6,
   "errors": [],
   "warnings": [
     {
       "code": "date_drift",
-      "count": 105
+      "count": 110
     },
     {
       "code": "legacy_missing_location",
@@ -60,7 +60,7 @@
       }
     },
     "corporate:althom": {
-      "status": "success",
+      "status": "scheduled_skip",
       "last_success_at": "2026-12-22T00:18:20.946Z",
       "scope": "employer_adapter",
       "method": "corporate:althom:posting-adapter:v1",
@@ -76,7 +76,7 @@
       }
     },
     "corporate:cosmos-sport": {
-      "status": "success",
+      "status": "scheduled_skip",
       "last_success_at": "2026-12-22T00:18:20.946Z",
       "scope": "employer_adapter",
       "method": "corporate:cosmos-sport:posting-adapter:v1",
@@ -92,7 +92,7 @@
       }
     },
     "corporate:irida-renesas": {
-      "status": "success",
+      "status": "scheduled_skip",
       "last_success_at": "2026-12-22T00:18:20.946Z",
       "scope": "employer_adapter",
       "method": "corporate:irida-renesas:posting-adapter:v1",
@@ -108,7 +108,7 @@
       }
     },
     "corporate:motodynamics": {
-      "status": "success",
+      "status": "scheduled_skip",
       "last_success_at": "2026-12-22T00:18:20.946Z",
       "scope": "employer_adapter",
       "method": "corporate:motodynamics:posting-adapter:v1",
@@ -124,7 +124,7 @@
       }
     },
     "corporate:netcompany": {
-      "status": "success",
+      "status": "scheduled_skip",
       "last_success_at": "2026-12-22T00:18:20.946Z",
       "scope": "employer_adapter",
       "method": "corporate:netcompany:posting-adapter:v1",
@@ -140,7 +140,7 @@
       }
     },
     "corporate:noesis": {
-      "status": "success",
+      "status": "scheduled_skip",
       "last_success_at": "2026-12-22T00:18:20.946Z",
       "scope": "employer_adapter",
       "method": "corporate:noesis:posting-adapter:v1",
@@ -156,7 +156,7 @@
       }
     },
     "corporate:plaisio": {
-      "status": "success",
+      "status": "scheduled_skip",
       "last_success_at": "2026-12-22T00:18:20.946Z",
       "scope": "employer_adapter",
       "method": "corporate:plaisio:posting-adapter:v1",
@@ -172,7 +172,7 @@
       }
     },
     "corporate:renesas": {
-      "status": "success",
+      "status": "scheduled_skip",
       "last_success_at": "2026-12-22T00:18:20.946Z",
       "scope": "employer_adapter",
       "method": "corporate:renesas:posting-adapter:v1",
@@ -188,7 +188,7 @@
       }
     },
     "corporate:tsmg": {
-      "status": "success",
+      "status": "scheduled_skip",
       "last_success_at": "2026-12-22T00:18:20.946Z",
       "scope": "employer_adapter",
       "method": "corporate:tsmg:posting-adapter:v1",
@@ -205,7 +205,7 @@
     },
     "jobfind": {
       "status": "success",
-      "last_success_at": "2026-12-22T00:18:20.946Z",
+      "last_success_at": "2026-12-22T13:20:46.607Z",
       "scope": "listing_page_unverified",
       "method": "jobfind:listing-page:v1",
       "inventory_count": 35,
@@ -237,16 +237,16 @@
     },
     "xe": {
       "status": "success",
-      "last_success_at": "2026-12-22T00:18:20.946Z",
+      "last_success_at": "2026-12-22T13:20:46.607Z",
       "scope": "listing_page_unverified",
       "method": "xe:listing-page:v1",
-      "inventory_count": 3,
-      "observed_count": 3,
+      "inventory_count": 4,
+      "observed_count": 4,
       "comparable": true,
       "missing": {
         "company": 1,
         "location": 0,
-        "employmentType": 3,
+        "employmentType": 4,
         "salaryRaw": 2,
         "date": 0
       }
