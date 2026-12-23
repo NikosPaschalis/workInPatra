@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T22:54:39.548Z",
-  "inventory": 126,
+  "checkedAt": "2026-12-23T12:58:52.883Z",
+  "inventory": 127,
   "corporateInventory": 22,
-  "observations": 4105,
-  "distinctSourceListings": 343,
-  "runs": 90,
+  "observations": 4145,
+  "distinctSourceListings": 351,
+  "runs": 91,
   "snapshots": 6,
   "errors": [],
   "warnings": [
     {
       "code": "date_drift",
-      "count": 110
+      "count": 113
     },
     {
       "code": "legacy_missing_location",
@@ -35,6 +35,11 @@
       "code": "stale_or_unverified_source",
       "count": 65,
       "detail": "kariera"
+    },
+    {
+      "code": "source_volume_shift",
+      "count": 1,
+      "detail": "xe"
     }
   ],
   "bySource": {
@@ -55,7 +60,7 @@
       }
     },
     "corporate:althom": {
-      "status": "success",
+      "status": "scheduled_skip",
       "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "employer_adapter",
       "method": "corporate:althom:posting-adapter:v1",
@@ -71,7 +76,7 @@
       }
     },
     "corporate:cosmos-sport": {
-      "status": "success",
+      "status": "scheduled_skip",
       "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "employer_adapter",
       "method": "corporate:cosmos-sport:posting-adapter:v1",
@@ -87,7 +92,7 @@
       }
     },
     "corporate:irida-renesas": {
-      "status": "success",
+      "status": "scheduled_skip",
       "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "employer_adapter",
       "method": "corporate:irida-renesas:posting-adapter:v1",
@@ -103,7 +108,7 @@
       }
     },
     "corporate:motodynamics": {
-      "status": "success",
+      "status": "scheduled_skip",
       "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "employer_adapter",
       "method": "corporate:motodynamics:posting-adapter:v1",
@@ -119,7 +124,7 @@
       }
     },
     "corporate:netcompany": {
-      "status": "success",
+      "status": "scheduled_skip",
       "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "employer_adapter",
       "method": "corporate:netcompany:posting-adapter:v1",
@@ -135,7 +140,7 @@
       }
     },
     "corporate:noesis": {
-      "status": "success",
+      "status": "scheduled_skip",
       "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "employer_adapter",
       "method": "corporate:noesis:posting-adapter:v1",
@@ -151,7 +156,7 @@
       }
     },
     "corporate:plaisio": {
-      "status": "success",
+      "status": "scheduled_skip",
       "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "employer_adapter",
       "method": "corporate:plaisio:posting-adapter:v1",
@@ -167,7 +172,7 @@
       }
     },
     "corporate:renesas": {
-      "status": "success",
+      "status": "scheduled_skip",
       "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "employer_adapter",
       "method": "corporate:renesas:posting-adapter:v1",
@@ -183,7 +188,7 @@
       }
     },
     "corporate:tsmg": {
-      "status": "success",
+      "status": "scheduled_skip",
       "last_success_at": "2026-12-22T22:54:38.805Z",
       "scope": "employer_adapter",
       "method": "corporate:tsmg:posting-adapter:v1",
@@ -200,7 +205,7 @@
     },
     "jobfind": {
       "status": "success",
-      "last_success_at": "2026-12-22T22:54:38.805Z",
+      "last_success_at": "2026-12-23T12:58:52.094Z",
       "scope": "listing_page_unverified",
       "method": "jobfind:listing-page:v1",
       "inventory_count": 35,
@@ -232,16 +237,16 @@
     },
     "xe": {
       "status": "success",
-      "last_success_at": "2026-12-22T22:54:38.805Z",
+      "last_success_at": "2026-12-23T12:58:52.094Z",
       "scope": "listing_page_unverified",
       "method": "xe:listing-page:v1",
-      "inventory_count": 4,
-      "observed_count": 4,
+      "inventory_count": 5,
+      "observed_count": 5,
       "comparable": true,
       "missing": {
         "company": 1,
         "location": 0,
-        "employmentType": 4,
+        "employmentType": 5,
         "salaryRaw": 2,
         "date": 0
       }
