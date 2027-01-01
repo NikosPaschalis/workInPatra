@@ -3,49 +3,48 @@
   "windows": [
     {
       "duration": 3,
-      "start": "2026-09",
-      "end": "2026-11",
+      "start": "2026-10",
+      "end": "2026-12",
       "available": 3,
       "missing": [],
       "latest": {
         "revision": 1,
-        "url": "/reports/2026-11/3m/",
-        "publishedAt": "2026-12-02",
+        "url": "/reports/2026-12/3m/",
+        "publishedAt": "2027-01-01",
         "templateVersion": 1,
         "methodologyVersion": 1,
-        "inputSha256": "01c06d2c7533ab3fcfeaf48c5d8b238d1f8a38fa52fb83200a46c4d0b5e79b74",
-        "htmlSha256": "309ac8febff4f6f69a37ad950772028a492078d698b105ca34f506e0e6bf5634",
-        "dataSha256": "f9afc511934aa2cbe836d5e01269f5360fd413f83aa3fade14396c363e6c70f5",
-        "inventory": 118,
-        "summary": "Η διαφορά μεταξύ πρώτης και τελευταίας καταγραφής ήταν +22 αγγελίες."
+        "inputSha256": "a8ab0e8c52acafa237a75ba587f01c472a159c45f4fccee370ec93d0f22432a7",
+        "htmlSha256": "122a1d3bb96456501e090f316c9f3b4bcb08c4b9aa3a53f241e785c4222dcc2c",
+        "dataSha256": "ca91c965aa56e0235b1b2e25db56c1e83e9c5278b97515669798403c8dda0db7",
+        "inventory": 140,
+        "summary": "Η διαφορά μεταξύ πρώτης και τελευταίας καταγραφής ήταν +59 αγγελίες."
       }
     },
     {
       "duration": 6,
-      "start": "2026-06",
-      "end": "2026-11",
+      "start": "2026-07",
+      "end": "2026-12",
       "available": 6,
       "missing": [],
       "latest": {
         "revision": 1,
-        "url": "/reports/2026-11/6m/",
-        "publishedAt": "2026-12-02",
+        "url": "/reports/2026-12/6m/",
+        "publishedAt": "2027-01-01",
         "templateVersion": 1,
         "methodologyVersion": 1,
-        "inputSha256": "a676d4270e50294ae7692eda04b1a062711a57172ba3adf390597419c9a9753d",
-        "htmlSha256": "7a14cf9256455e776c2ea2f237dc91c41da4f854bbf87dca31aacb62e374478b",
-        "dataSha256": "5c9b6821524f10343da4f4024ab5940672dda2200df0e3d18092c1d28a855e8b",
-        "inventory": 118,
-        "summary": "Η διαφορά μεταξύ πρώτης και τελευταίας καταγραφής ήταν +3 αγγελίες."
+        "inputSha256": "af4953b55c8c909f174fc43ac27ba2d3bf8ed2f6ce12f00648f013afedeb9897",
+        "htmlSha256": "21da58eb64b095a53a909a6b496872476cb11cf155349e00ee18a51936e03928",
+        "dataSha256": "2597a0d87af46eea9399bfdd63c4fe8ab11d416ee9b8b0730c069c5a712e81cf",
+        "inventory": 140,
+        "summary": "Η διαφορά μεταξύ πρώτης και τελευταίας καταγραφής ήταν +61 αγγελίες."
       }
     },
     {
       "duration": 12,
-      "start": "2025-12",
-      "end": "2026-11",
-      "available": 6,
+      "start": "2026-01",
+      "end": "2026-12",
+      "available": 7,
       "missing": [
-        "2025-12",
         "2026-01",
         "2026-02",
         "2026-03",
@@ -56,6 +55,44 @@
     }
   ],
   "entries": [
+    {
+      "start": "2026-10",
+      "end": "2026-12",
+      "duration": 3,
+      "revisions": [
+        {
+          "revision": 1,
+          "url": "/reports/2026-12/3m/",
+          "publishedAt": "2027-01-01",
+          "templateVersion": 1,
+          "methodologyVersion": 1,
+          "inputSha256": "a8ab0e8c52acafa237a75ba587f01c472a159c45f4fccee370ec93d0f22432a7",
+          "htmlSha256": "122a1d3bb96456501e090f316c9f3b4bcb08c4b9aa3a53f241e785c4222dcc2c",
+          "dataSha256": "ca91c965aa56e0235b1b2e25db56c1e83e9c5278b97515669798403c8dda0db7",
+          "inventory": 140,
+          "summary": "Η διαφορά μεταξύ πρώτης και τελευταίας καταγραφής ήταν +59 αγγελίες."
+        }
+      ]
+    },
+    {
+      "start": "2026-07",
+      "end": "2026-12",
+      "duration": 6,
+      "revisions": [
+        {
+          "revision": 1,
+          "url": "/reports/2026-12/6m/",
+          "publishedAt": "2027-01-01",
+          "templateVersion": 1,
+          "methodologyVersion": 1,
+          "inputSha256": "af4953b55c8c909f174fc43ac27ba2d3bf8ed2f6ce12f00648f013afedeb9897",
+          "htmlSha256": "21da58eb64b095a53a909a6b496872476cb11cf155349e00ee18a51936e03928",
+          "dataSha256": "2597a0d87af46eea9399bfdd63c4fe8ab11d416ee9b8b0730c069c5a712e81cf",
+          "inventory": 140,
+          "summary": "Η διαφορά μεταξύ πρώτης και τελευταίας καταγραφής ήταν +61 αγγελίες."
+        }
+      ]
+    },
     {
       "start": "2026-09",
       "end": "2026-11",
